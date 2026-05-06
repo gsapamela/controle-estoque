@@ -21,15 +21,15 @@ class Rotisseria(Produto):
  
 produtos = [
     Padaria("Pão"),
+    Padaria("Manteiga"),
+    Padaria("Maionese"),
     Bebidas("Leite"),
-    Rotisseria("Mortadela"),
-    Rotisseria("Presunto"),
-    Rotisseria("Queijo"),
     Bebidas("Refrigerante"),
     Bebidas("Suco"),
     Bebidas("Água"),
-    Padaria("Manteiga"),
-    Padaria("Maionese"),
+    Rotisseria("Mortadela"),
+    Rotisseria("Presunto"),
+    Rotisseria("Queijo"),   
 ]
  
 catalogo = {str(i): {"nome": p.nome, "setor": p.setor} for i, p in enumerate(produtos, 1)}
